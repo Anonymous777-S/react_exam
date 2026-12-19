@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "node --test",
     "test:coverage": "node --test --experimental-test-coverage",
-    "test:run": "vitest run"
+    "test:run": "vitest run",
+    "start": "npx serve -s dist -l ${PORT:-10000}"
   },
   "dependencies": {
     "react": "^19.3.1",
