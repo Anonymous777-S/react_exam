@@ -3,7 +3,7 @@ import { formatStatus } from './formatStatus.js';
 
 describe('formatStatus', () => {
   it('перекладає відомі статуси українською', () => {
-    expect(formatStatus('Alive')).toBe('Неживий');
+    expect(formatStatus('Alive')).toBe('Живий');
     expect(formatStatus('Dead')).toBe('Мертвий');
     expect(formatStatus('unknown')).toBe('Невідомо');
   });
